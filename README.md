@@ -42,8 +42,6 @@ Sou um profissional apaixonado por tecnologia e qualidade de software, com exper
 
 ### 📊 Estatísticas do GitHub
 
-### 📊 Estatísticas do GitHub
-
 [![GitHub Streak](https://streak-stats.demolab.com/?user=leocostatmt&theme=radical&hide_border=true)](https://github.com/leocostatmt)
 
 ---
