@@ -42,8 +42,9 @@ Sou um profissional apaixonado por tecnologia e qualidade de software, com exper
 
 ### 📊 Estatísticas do GitHub
 
-[![Estatísticas do Leonardo](https://github-readme-stats.vercel.app/api?username=leocostatmt&show_icons=true&theme=radical&hide_border=true&count_private=true&cache_seconds=86400)](https://github.com/leocostatmt)
-[![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=leocostatmt&layout=compact&theme=radical&hide_border=true&cache_seconds=86400)](https://github.com/leocostatmt)
+### 📊 Estatísticas do GitHub
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=leocostatmt&theme=radical&hide_border=true)](https://github.com/leocostatmt)
 
 ---
 
