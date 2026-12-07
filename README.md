@@ -6,9 +6,9 @@ Sou um profissional apaixonado por tecnologia e qualidade de software, com exper
 
 ### 🚀 Sobre Mim
 
-* 🎓 Formado como **Técnico em Desenvolvimento de Sistemas** e atualmente cursando **Gestão da Tecnologia da Informação**.
+* 🎓 Formado como **Técnico em Desenvolvimento de Sistemas** , graduado em **Gestão da Tecnologia da Informação** e atualmente cursando **Engenharia de Software**.
 * 💼 Trabalho com suporte, análise e automação de deploys para sistemas de varejo (PDVs, ERPs e CRMs), com forte vivência em ambientes Linux.
-* 🎯 Meu foco atual é me consolidar na área de **Desenvolvimento e Quality Assurance (QA)**, criando testes automatizados robustos e desenvolvendo soluções escaláveis.
+* 🎯 Meu foco atual é me consolidar na área de **Desenvolvimento e Quality Assurance (QA)**, criando testes automatizados robustos e desenvolvendo soluções inteligentes e escaláveis.
 * ⚡ **Curiosidade:** Quando não estou codando, criando scripts ou caçando bugs, você provavelmente vai me encontrar fazendo meus treinos de corrida 🏃‍♂️ ou focado em projetos de modificação automotiva 🚗.
 
 ---
